@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+.bar {
+  padding: 5px 10px;
+  margin-top: 20px;
+  background-color: #202a47;
+  width: 100%;
+  max-width: 800px;
+  height: 50px;
+  border-radius: 8px;
+  display: flex;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.icon {
+  font-size: 22px;
+  color: #edeeeb;
+}
+
+.inputField {
+  flex: 1;
+  height: 100%;
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color: #edeeeb;
+  font-size: 16px;
+}
+
+/* Profile Container */
+.profileContainer {
+  margin: 40px auto 0 auto;
+  background-color: #202a47;
+  width: 100%;
+  max-width: 800px;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.profile img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.content .name {
+  font-family: "Montserrat", sans-serif;
+  color: #edeeeb;
+}
+
+.content .name h1 {
+  font-size: 22px;
+}
+.content .name p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.content .date {
+  font-family: "Poppins", sans-serif;
+}
+
+.content .date p {
+  font-size: 14px;
+  color: #edeeeb;
+}
+
+/* Bio + Stats */
+.bioContainer {
+  margin-top: 25px;
+  color: #edeeeb;
+  width: 100%;
+}
+
+.bioContainer p {
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+}
+
+.userDetails {
+  background-color: #151d2f;
+  width: 100%;
+  min-height: 90px;
+  border-radius: 8px;
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+.userDetails .detailBox {
+  text-align: center;
+  flex: 1 1 100px;
+  margin: 10px;
+}
+
+.userDetails .detailBox h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+.userDetails .detailBox p {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+/* 📱 Responsive Media Queries */
+@media (max-width: 768px) {
+  .bar {
+    display: flex;
+  }
+  .profile img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .content .name h1 {
+    font-size: 20px;
+  }
+
+  .userDetails .detailBox h2 {
+    font-size: 20px;
+  }
+
+  .userDetails .detailBox p {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bar {
+    height: auto;
+    padding: 10px;
+    gap: 10px;
+  }
+
+  .inputField {
+    width: 100%;
+    text-align: center;
+  }
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .bioContainer {
+    text-align: center;
+  }
+
+  .userDetails {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
